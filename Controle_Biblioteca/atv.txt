@@ -1,0 +1,6 @@
+Atividade 2 – Sistema de Controle de Biblioteca
+Desenvolva um software em C para controlar uma biblioteca utilizando estruturas relacionadas.
+Crie uma estrutura Livro (código, título, autor), uma estrutura Usuario (id, nome) e uma estrutura
+Emprestimo que relacione um usuário, um livro e a data do empréstimo. O sistema deve permitir
+cadastrar usuários, cadastrar livros, registrar empréstimos e listar os livros emprestados por
+usuário. Utilize arquivos .h para as estruturas e .c para as funções.
